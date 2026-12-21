@@ -240,7 +240,7 @@ $imageLines = ""
 
 foreach ($image in $actualImages) {
 
-    $imageLines += "        <img src=`"images/$image`" alt=`"`">`r`n"
+    $imageLines += "        <img data-src=`"images/$image`" alt=`"`">`r`n"
 
 }
 

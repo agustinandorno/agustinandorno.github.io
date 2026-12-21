@@ -166,7 +166,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 
       const newImage = document.createElement("img");
 
-      newImage.src = image.getAttribute("src");
+      newImage.src =
+  image.getAttribute("data-src") ||
+  image.getAttribute("src");
 
       newImage.alt =
         image.getAttribute("alt") || "";
